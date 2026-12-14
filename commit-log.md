@@ -91,3 +91,15 @@ Working lab 3 code
 - one_shot_gate: the joint-box warning now says to press Initial Position in UFactory Studio and try again, as the handout does (it was Manual Mode)
 - handeye_gripper: the remaining A names renamed to W (corners_W, p_face_W, n_W, p_top_W, p_contact_W, p_W), plus the "Frame W" comment in aruco_artifact_detector.py
 - lab3_instructions.md: T_G_A -> T_G_W
+
+
+# v10.4 - self-checks for the student functions
+## 11 Dec 2026
+- handeye_gripper, key_control, vision: each student function now has a self-check that runs with no robot, camera or data files (python3 handeye_gripper.py check; python3 key_control.py; python3 vision.py): fixed scenes with the answers written out as numbers, a round trip against the given code where one exists, and a named verdict. All three pass on the reference implementations; verified to catch a wrong chain order, a tip sign flip and an inverted depth.
+
+# v10.5 - Ferdis patch applied
+## 14 Dec 2026
+- Patch applied tightening self checks
+    - vision.py now checks against a rectangular block for correct silhouette
+    - Tighter tolerance for the self checks
+
